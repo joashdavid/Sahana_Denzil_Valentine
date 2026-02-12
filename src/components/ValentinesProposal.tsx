@@ -11,42 +11,42 @@ const playfairDisplay = Playfair_Display({
 
 // 36 images
 const images = [
-  "/game-photos/1.avif",
-  "/game-photos/2.avif",
-  "/game-photos/3.avif",
-  "/game-photos/4.avif",
-  "/game-photos/5.avif",
-  "/game-photos/6.avif",
-  "/game-photos/7.avif",
-  "/game-photos/8.avif",
-  "/game-photos/9.avif",
-  "/game-photos/10.avif",
-  "/game-photos/11.avif",
-  "/game-photos/12.avif",
-  "/game-photos/13.avif",
-  "/game-photos/14.avif",
-  "/game-photos/15.avif",
-  "/game-photos/16.avif",
-  "/game-photos/17.avif",
-  "/game-photos/18.avif",
-  "/game-photos/19.avif",
-  "/game-photos/20.avif",
-  "/game-photos/21.avif",
-  "/game-photos/22.avif",
-  "/game-photos/23.avif",
-  "/game-photos/24.avif",
-  "/game-photos/25.avif",
-  "/game-photos/26.avif",
-  "/game-photos/27.avif",
-  "/game-photos/28.avif",
-  "/game-photos/29.avif",
-  "/game-photos/30.avif",
-  "/game-photos/31.avif",
-  "/game-photos/32.avif",
-  "/game-photos/33.avif",
-  "/game-photos/34.avif",
-  "/game-photos/35.avif",
-  "/game-photos/36.avif",
+  "/game-photos/Image1.avif",
+  "/game-photos/Image2.avif",
+  "/game-photos/Image3.avif",
+  "/game-photos/Image4.avif",
+  "/game-photos/Image5.avif",
+  "/game-photos/Image6.avif",
+  "/game-photos/Image7.avif",
+  "/game-photos/Image8.avif",
+  "/game-photos/Image9.avif",
+  "/game-photos/Image10.avif",
+  "/game-photos/Image11.avif",
+  "/game-photos/Image12.avif",
+  "/game-photos/Image13.avif",
+  "/game-photos/Image14.avif",
+  "/game-photos/Image15.avif",
+  "/game-photos/Image16.avif",
+  "/game-photos/Image17.avif",
+  "/game-photos/Image18.avif",
+  "/game-photos/Image19.avif",
+  "/game-photos/Image20.avif",
+  "/game-photos/Image21.avif",
+  "/game-photos/Image22.avif",
+  "/game-photos/Image23.avif",
+  "/game-photos/Image24.avif",
+  "/game-photos/Image25.avif",
+  "/game-photos/Image26.avif",
+  "/game-photos/Image27.avif",
+  "/game-photos/Image28.avif",
+  "/game-photos/Image29.avif",
+  "/game-photos/Image30.avif",
+  "/game-photos/Image31.avif",
+  "/game-photos/Image32.avif",
+  "/game-photos/Image33.avif",
+  "/game-photos/Image34.avif",
+  "/game-photos/Image35.avif",
+  "/game-photos/Image36.avif",
 ];
 
 export default function ValentinesProposal() {
@@ -132,20 +132,20 @@ export default function ValentinesProposal() {
             <h2
               className={`text-5xl font-semibold mb-8 ${playfairDisplay.className}`}
             >
-              Will you be my Valentine?
+              You are my Valentine
             </h2>
             <Image
-              src="/sad_hamster.png"
-              alt="Sad Hamster"
-              width={200}
-              height={200}
+              src="/mushrooms.png"
+              alt="Cute mushrooms"
+              width={300}
+              height={300}
             />
             <div className="flex space-x-4 mt-10">
               <button
                 className="px-6 py-2 text-lg font-semibold text-white bg-gradient-to-r from-pink-500 to-rose-500 rounded-xl hover:from-pink-600 hover:to-rose-600 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl"
                 onClick={handleYesClick}
               >
-                Yes, I will! 🥰
+                Yes, I am! 🥰
               </button>
               <button
                 className="px-6 py-2 text-lg font-semibold text-white bg-gradient-to-r from-gray-500 to-gray-600 rounded-xl hover:from-gray-600 hover:to-gray-700 transform hover:scale-95 transition-all duration-300 shadow-lg"
@@ -161,7 +161,7 @@ export default function ValentinesProposal() {
                 onMouseEnter={() => setPosition(getRandomPosition())}
                 onClick={() => setPosition(getRandomPosition())}
               >
-                No, I won&apos;t 😢
+                No, I'm not! 😢
               </button>
             </div>
           </motion.div>
@@ -175,13 +175,14 @@ export default function ValentinesProposal() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
           >
-            Thank you for accepting, I love you! 💕
-            <p className="text-sm mt-4">For more information, write me!!! 💌</p>
+            It was meant to be. Good for you, okay us! Love you! 💕
+            {/* <p className="text-sm mt-4">For more information, write me!!! 💌</p> */}
             <Image
-              src="/hamster_jumping.gif"
-              alt="Hamster Feliz"
-              width={200}
-              height={200}
+            className="mt-5"
+              src="/love-kawaii.gif"
+              alt="Sunflower"
+              width={250}
+              height={250}
               unoptimized
             />
           </motion.div>
